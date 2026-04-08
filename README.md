@@ -7,12 +7,19 @@ Construction and Maintenance Manager | MIT in IT Security & Cybersecurity Enthus
 ### Languages
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Swift](https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
 ![Shell](https://img.shields.io/badge/Shell_Script-121011?style=for-the-badge&logo=gnu-bash&logoColor=white)
 ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
 
 ### Frameworks & Tools
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![Electron](https://img.shields.io/badge/Electron-47848F?style=for-the-badge&logo=electron&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
@@ -20,6 +27,7 @@ Construction and Maintenance Manager | MIT in IT Security & Cybersecurity Enthus
 ![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white)
 
 ### Databases
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white)
 ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
@@ -54,10 +62,11 @@ Construction and Maintenance Manager | MIT in IT Security & Cybersecurity Enthus
 ![Google Sheets](https://img.shields.io/badge/Google_Sheets-34A853?style=for-the-badge&logo=google-sheets&logoColor=white)
 
 ## 📊 Featured Projects
-- [Fiber Ops Dashboard](https://github.com/CamoRageaholic1/fiber-ops-dashboard) - Production operations dashboard
-- [CZD Port Scanner](https://github.com/CamoRageaholic1/CZD_Port_Scanner) - Network security tool
-- [OSINT Aggregator](https://github.com/CamoRageaholic1/osint_aggregator) - Intelligence gathering from public sources
-- [iMessage Claude Monitor](https://github.com/CamoRageaholic1/imessage-claude-monitor) - AI-powered messaging automation
+- 🔒 **[FiberFlow Inventory](https://github.com/CamoRageaholic1/FiberFlow)** *(private)* — Production-grade ISP inventory management system. Full-stack: Node.js/Express + MongoDB backend, React/Vite web app, Electron desktop, SwiftUI iOS & React Native Android apps. Features JWT auth, RBAC, audit logging, QR scanning, and low-stock alerts.
+- [Fiber Ops Dashboard](https://github.com/CamoRageaholic1/fiber-ops-dashboard) — Production operations dashboard
+- [CZD Port Scanner](https://github.com/CamoRageaholic1/CZD_Port_Scanner) — Network security tool
+- [OSINT Aggregator](https://github.com/CamoRageaholic1/osint_aggregator) — Intelligence gathering from public sources
+- [iMessage Claude Monitor](https://github.com/CamoRageaholic1/imessage-claude-monitor) — AI-powered messaging automation
 
 ## 📫 Connect
 - LinkedIn: [linkedin.com/in/davidosisek](https://www.linkedin.com/in/davidosisek)
