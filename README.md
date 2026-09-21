@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Dave (CamoZeroDay)
 
-Construction and Maintenance Manager | MIT in IT Security & Cybersecurity Enthusiast
+Senior DevOps Engineer | MIT in IT Security & Cybersecurity Enthusiast
 
 ## 🛠️ Tech Stack
 
